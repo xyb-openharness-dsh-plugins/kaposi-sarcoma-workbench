@@ -1,0 +1,50 @@
+{
+  "topic": "kaposi sarcoma",
+  "year": "2026",
+  "snapshotDate": "2026-11-24",
+  "retrievedAt": "2026-11-24T03:58:14.712Z",
+  "source": "ClinicalTrials.gov API v2",
+  "tool": "scripts/fetch-kaposi-trials-2026.mjs",
+  "queries": [
+    {
+      "key": "kaposi_sarcoma",
+      "keyword": "Kaposi Sarcoma",
+      "note": "英文标准病种名（覆盖四型卡波西肉瘤）"
+    },
+    {
+      "key": "kaposis_sarcoma",
+      "keyword": "Kaposi's Sarcoma",
+      "note": "英文所有格常见检索词"
+    },
+    {
+      "key": "aids_ks",
+      "keyword": "AIDS-related Kaposi Sarcoma",
+      "note": "AIDS 相关型卡波西肉瘤"
+    },
+    {
+      "key": "hhv8_ks",
+      "keyword": "HHV-8 Kaposi Sarcoma",
+      "note": "HHV-8 / KSHV 相关性卡波西肉瘤"
+    }
+  ],
+  "recordCount": 191,
+  "dbCount": 191,
+  "sourceStatusRows": 4,
+  "relevantCount": 161,
+  "recruitingCount": 25,
+  "chinaSiteCount": 2,
+  "honesty": {
+    "sourceApi": "https://clinicaltrials.gov/api/v2/studies",
+    "offlineCorpora": "当前快照直接采自 ClinicalTrials.gov API v2 公开登记接口；ChiCTR/CDE 离线语料未覆盖卡波西肉瘤，如需国内中心补充需现场联网核验官方登记库",
+    "statusWording": "登记状态 ≠ 有效 ≠ 安全 ≠ 可入组；快照随时间过期，实际入组资格以研究中心与主诊医生核实为准",
+    "mergeRule": "按 NCT 登记号唯一去重合并，保留命中过的查询词来源（mergedSources）"
+  },
+  "files": {
+    "trials.jsonl": {
+      "sha256": "f2e381916a680b2e21340ec5d938a5ed4238e02a551feb005104ea2525276f80"
+    },
+    "trials.sqlite": {
+      "sha256": "011bf6922422cf1e7042e5e2456ca3fb3f0df039b36b6eaa5af3f6ded526b111"
+    }
+  }
+}

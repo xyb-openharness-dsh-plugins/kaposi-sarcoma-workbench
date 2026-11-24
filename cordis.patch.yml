@@ -1,3 +1,5 @@
 - insert:
-    - id: kaposi-sarcoma-workbench-main
+    - id: kaposi-main
       name: "@xyb-community/kaposi-sarcoma-workbench"
+      config:
+        root: !!js dshHomePath('kaposi')
