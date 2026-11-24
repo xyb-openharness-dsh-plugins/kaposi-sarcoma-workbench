@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/kaposi-sarcoma-workbench",
+  "title": "小卡宝 KaposiPal · 卡波西肉瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/kaposi-sarcoma-workbench",
+  "description": "面向卡波西肉瘤（Kaposi Sarcoma · 小卡宝 KaposiPal · NCCN #47）患者与照护者的本机优先工作台：HHV-8/KSHV 相关性与四型分类、ACTSG TIS 分期原话、CD4+/病毒载量/病灶计数/下肢水肿腿围差 4 组 8 项指标与一图秀、ART 抗病毒/脂质体阿霉素/局部放疗历程与私密三出口隔离",
+  "slug": "kaposi-sarcoma-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "卡波西肉瘤患者本人与授权照护者；覆盖经典型/地方型/医源性免疫抑制相关/AIDS相关四型、ACTSG TIS 分期、ART 与化疗/局部放疗全程",
+  "scenario": "患者整理 CD4+ T 细胞与病毒载量、皮肤黏膜病灶计数与下肢水肿腿围差、血象与白蛋白、ART 抗病毒与 PLD/紫杉醇化疗及局部放疗记录，追踪内脏受累筛查与水肿压力护理解答",
+  "coreFlow": [
+    "选择本地资料目录并登记化验（CD4+/病毒载量/血常规/生化）、皮肤病灶、影像与治疗记录",
+    "核对指标与医生确认分期（ACTSG TIS），形成多指标归一化一图秀",
+    "录入并回顾 ART/免疫抑制调整、化疗、局部放疗等治疗历程",
+    "检索卡波西肉瘤临床试验（三要素+评分方块，排除健康人群/预防性疫苗）",
+    "准备复诊问题清单并严格隔离私密感受记录"
+  ],
+  "completion": "完整 9 大一级菜单与 26 条叶子路由、4 组 8 项 194px 3D 翻转指标卡、病情一图秀、创建治疗按钮与 SQLite 持久化、临床三要素与评分方块，通过全部门禁、浏览器探针与 DSH Desktop 装机验证"
+}
